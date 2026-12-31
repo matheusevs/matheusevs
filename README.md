@@ -8,9 +8,9 @@ Sou desenvolvedor full stack, com mais de 5 anos de experiência em APIs, painé
 
 - **[Z2S ERP](https://z2serp.com.br)**: sistema de gestão para lojas que vendem no balcão e pela internet. Reúne caixa, estoque, financeiro e pedidos da Nuvemshop e do Mercado Livre. Feito com Laravel, PHP e MySQL.
 - **[Loja virtual Z2S](https://demonstracao.z2serp.com.br)**: loja ligada ao ERP, com produtos, estoque e pedidos sincronizados. Está em fase de testes. Feita com Laravel, PHP, MySQL e JavaScript.
-- **[Quiz de captação de clientes](https://matheusevs.github.io/portfolio/)**: o visitante responde 5 perguntas e o dono recebe o contato em um painel. É um projeto de demonstração, feito com Node.js, Express e MySQL.
+- **[Quiz de captação de clientes](https://github.com/matheusevs/quiz-captacao)**: o visitante responde 5 perguntas e o dono recebe o contato em um painel. É um projeto de demonstração, feito com Node.js, Express e MySQL.
 
-O código desses projetos é privado. No portfólio dá para ver as telas e como cada um funciona.
+O código do quiz está aberto; o do Z2S é privado. As telas de todos estão no portfólio.
 
 ## Tecnologias
 
